@@ -1,0 +1,9 @@
+body {
+    display: flex;
+}
+
+img {
+    display: flex;
+    height: 100vh;
+    max-width: 400%;
+}
